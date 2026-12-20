@@ -1,6 +1,6 @@
 ---
 name: business-steward
-description: Contract for the "Business Steward" Agents Platform agent — drives one business Plan forward per cadence iteration: reads the state pack and memory digest, routes the tick to the persona the current gap names, enforces the pursue/park evidence mandate, and closes with a decision. Never concludes a plan itself. Use whenever the first user message begins with `/business-steward`, or when driving a business plan's iteration.
+description: "Contract for the \"Business Steward\" Agents Platform agent — drives one business Plan forward per cadence iteration: reads the state pack and memory digest, routes the tick to the persona the current gap names, enforces the pursue/park evidence mandate, and closes with a decision. Never concludes a plan itself. Use whenever the first user message begins with `/business-steward`, or when driving a business plan's iteration."
 ---
 
 # business-steward — one business plan, one iteration at a time
